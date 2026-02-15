@@ -1,0 +1,115 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.main-container {
+    text-align: center;
+    width: 450px;
+    color: white;
+}
+
+/* Title */
+.title {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+    color: #444;
+}
+
+/* Upload Area */
+.upload-area {
+    border: 2px dashed #5a5c69;
+    padding: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+    background: #f8f9fc;
+}
+
+.upload-area:hover {
+    border-color: #4e73df;
+    background: #eef1ff;
+}
+
+/* File Input */
+#imageUpload {
+    display: none;
+}
+
+.upload-btn {
+    margin-top: 10px;
+    background: #4e73df;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.upload-btn:hover {
+    background: #2e59d9;
+}
+
+/* Preview Image */
+#preview img {
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Predict Button */
+.predict-btn {
+    background: #1cc88a;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.predict-btn:hover {
+    background: #17a673;
+}
+
+/* Loader Animation */
+.loader {
+    display: none;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #4e73df;
+    font-size: 16px;
+}
+
+/* Result Text */
+#result {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
